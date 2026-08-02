@@ -76,43 +76,70 @@
     </div>
 
     <main>
-        <!-- Hero Section -->
+        <!-- Asymmetric Integrated Hero Section -->
         <section id="home" class="hero-section">
-            <div class="hero-content">
-                <!-- User Uploaded Profile Photo inside Glowing Avatar Ring -->
-                <div class="avatar-glow-ring reveal">
-                    <img src="assets/profile.jpg" alt="Sayani Bharath Profile Photo">
+            <div class="hero-grid">
+                <!-- Left Text Side -->
+                <div class="hero-text-side">
+                    <div class="hero-greeting reveal">
+                        <i class="fa-solid fa-sparkles" style="color: var(--purple-main);"></i> AI Engineer & Developer
+                    </div>
+                    <h1 class="hero-name reveal">Sayani <span class="text-gradient">Bharath</span></h1>
+                    
+                    <div class="hero-title-container reveal">
+                        <h2 class="hero-title"><span id="typing-role"></span></h2>
+                    </div>
+                    
+                    <p class="hero-summary reveal">
+                        Computer Science undergraduate at <strong>SRM Institute of Science & Technology</strong> specializing in Deep Learning, XAI (Explainable AI), Medical Image Segmentation, and Embedded Systems.
+                    </p>
+                    
+                    <div class="hero-actions reveal">
+                        <a href="#projects" class="btn btn-primary">
+                            <i class="fa-solid fa-rocket"></i> Explore Projects
+                        </a>
+                        <a href="assets/resume.pdf" class="btn btn-outline" download="Sayani_Bharath_Resume.pdf">
+                            <i class="fa-solid fa-file-arrow-down"></i> Download Resume
+                        </a>
+                    </div>
+                    
+                    <div class="social-links reveal">
+                        <a href="mailto:bharathsayani147@gmail.com" class="btn-icon" title="Email"><i class="fa-solid fa-envelope"></i></a>
+                        <a href="https://linkedin.com/in/" target="_blank" class="btn-icon" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://github.com/bharath7sayani" target="_blank" class="btn-icon" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                    </div>
                 </div>
 
-                <span class="hero-greeting reveal">AI Engineer & Developer</span>
-                <h1 class="hero-name reveal">Sayani <span class="text-gradient">Bharath</span></h1>
-                
-                <div class="hero-title-container reveal">
-                    <h2 class="hero-title"><span id="typing-role"></span></h2>
-                </div>
-                
-                <p class="hero-summary reveal">
-                    Computer Science undergraduate at SRM Institute specializing in Deep Learning, XAI (Explainable AI), Medical Image Segmentation, and Embedded Systems. Innovating for real-world impact.
-                </p>
-                
-                <div class="hero-actions reveal">
-                    <a href="#projects" class="btn btn-primary">
-                        <i class="fa-solid fa-rocket"></i> View Showcase
-                    </a>
-                    <a href="assets/resume.pdf" class="btn btn-outline" download="Sayani_Bharath_Resume.pdf">
-                        <i class="fa-solid fa-file-arrow-down"></i> Download Resume
-                    </a>
-                </div>
-                
-                <div class="social-links reveal">
-                    <a href="mailto:bharathsayani147@gmail.com" class="btn-icon" title="Email"><i class="fa-solid fa-envelope"></i></a>
-                    <a href="https://linkedin.com/in/" target="_blank" class="btn-icon" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-                    <a href="https://github.com/" target="_blank" class="btn-icon" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                <!-- Right Seamlessly Blended Photo Showcase -->
+                <div class="hero-photo-wrapper reveal">
+                    <!-- Aurora Glow radiating from behind image -->
+                    <div class="hero-photo-aurora"></div>
+
+                    <!-- Floating Orbit Tech Icons -->
+                    <div class="orbit-icon orbit-icon-1" title="PyTorch / AI"><i class="fa-solid fa-brain"></i></div>
+                    <div class="orbit-icon orbit-icon-2" title="Java / C++"><i class="fa-solid fa-code"></i></div>
+
+                    <!-- Floating Status Badges -->
+                    <div class="floating-badge badge-top-right">
+                        <i class="fa-solid fa-trophy" style="color: #F59E0B;"></i> Best Paper Award
+                    </div>
+                    <div class="floating-badge badge-bottom-left">
+                        <i class="fa-solid fa-microchip" style="color: var(--accent-cyan);"></i> NIT Trichy Intern
+                    </div>
+                    <div class="floating-badge badge-bottom-right">
+                        <i class="fa-solid fa-graduation-cap" style="color: var(--purple-light);"></i> 8.79 CGPA
+                    </div>
+
+                    <!-- Integrated Glass Photo Card -->
+                    <div class="hero-photo-card tilt-card">
+                        <img src="assets/profile.jpg" alt="Sayani Bharath">
+                        <div class="hero-photo-overlay"></div>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- About Section -->
+        <!-- About Section with Integrated Card -->
         <section id="about">
             <h2 class="section-title reveal">About <span class="text-gradient-purple">Me</span></h2>
             <div class="about-grid">
@@ -256,7 +283,7 @@
                             <span class="tech-chip">XAI</span>
                             <span class="tech-chip">PyTorch</span>
                         </div>
-                        <a href="#" class="btn btn-outline"><i class="fa-brands fa-github"></i> Code & Paper</a>
+                        <a href="https://github.com/bharath7sayani" target="_blank" class="btn btn-outline"><i class="fa-brands fa-github"></i> Code & Paper</a>
                     </div>
                 </div>
 
@@ -273,7 +300,7 @@
                             <span class="tech-chip">Grad-CAM++</span>
                             <span class="tech-chip">XAI</span>
                         </div>
-                        <a href="#" class="btn btn-outline"><i class="fa-brands fa-github"></i> Code & Paper</a>
+                        <a href="https://github.com/bharath7sayani" target="_blank" class="btn btn-outline"><i class="fa-brands fa-github"></i> Code & Paper</a>
                     </div>
                 </div>
 
@@ -290,7 +317,7 @@
                             <span class="tech-chip">Novel Activation</span>
                             <span class="tech-chip">Medical Vision</span>
                         </div>
-                        <a href="#" class="btn btn-outline"><i class="fa-brands fa-github"></i> Code & Paper</a>
+                        <a href="https://github.com/bharath7sayani" target="_blank" class="btn btn-outline"><i class="fa-brands fa-github"></i> Code & Paper</a>
                     </div>
                 </div>
 
@@ -307,7 +334,7 @@
                             <span class="tech-chip">Computer Vision</span>
                             <span class="tech-chip">Waste Sorting</span>
                         </div>
-                        <a href="#" class="btn btn-outline"><i class="fa-brands fa-github"></i> Details</a>
+                        <a href="https://github.com/bharath7sayani" target="_blank" class="btn btn-outline"><i class="fa-brands fa-github"></i> Details</a>
                     </div>
                 </div>
             </div>
